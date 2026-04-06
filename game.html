@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Games | Satriaimaniar</title>
+    <meta content="" name="description" />
+    <meta content="" name="keywords" />
+
+    <!-- Favicons -->
+    <link
+      href="assets/img/Leonardo_Phoenix_10_Minimalist_and_modern_letter_S_logo_design_0.jpg"
+      rel="icon"
+    />
+    <link
+      href="assets/img/Leonardo_Phoenix_10_Minimalist_and_modern_letter_S_logo_design_2.jpg"
+      rel="apple-touch-icon"
+    />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+
+    <style>
+      .portfolio-content {
+        transition: all 0.3s ease-in-out;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .portfolio-content:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+        border-color: var(--accent-color) !important;
+      }
+
+      .game-img-wrapper {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        aspect-ratio: 16 / 9;
+        margin-bottom: 15px;
+        background: #f8f9fa;
+      }
+
+      .game-img-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .portfolio-content:hover .game-img-wrapper img {
+        transform: scale(1.1);
+      }
+
+      .game-info h4 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: var(--heading-color);
+      }
+
+      .game-info p {
+        flex-grow: 1;
+      }
+
+      .btn-play {
+        transition: all 0.3s ease;
+        border-radius: 50px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .btn-play:hover {
+        letter-spacing: 1.5px;
+      }
+    </style>
+  </head>
+
+  <body class="index-page">
+    <header id="header" class="header dark-background d-flex flex-column">
+      <i class="header-toggle d-xl-none bi bi-list"></i>
+
+      <div class="profile-img">
+        <img src="assets/img/25.jpeg" alt="" class="img-fluid rounded-circle" />
+      </div>
+
+      <a
+        href="index.html"
+        class="logo d-flex align-items-center justify-content-center"
+      >
+        <h1 class="sitename">Satria Imaniar</h1>
+      </a>
+
+      <div class="social-links text-center">
+        <a
+          href="https://www.facebook.com/share/15ztFhFsYr/?mibextid=qi2Omg"
+          class="facebook"
+          ><i class="bi bi-facebook"></i
+        ></a>
+        <a
+          href="https://www.instagram.com/satriaimaniar?igsh=MWlzMjRqbjVzODZmYw=="
+          class="instagram"
+          ><i class="bi bi-instagram"></i
+        ></a>
+        <a
+          href="https://www.linkedin.com/in/satria-imaniar-524448345/"
+          class="linkedin"
+          ><i class="bi bi-linkedin"></i
+        ></a>
+        <a href="https://github.com/SatriaImaniar" class="linkedin"
+          ><i class="bi bi-github"></i
+        ></a>
+      </div>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li>
+            <a href="index.html#hero"
+              ><i class="bi bi-house navicon"></i>Home</a
+            >
+          </li>
+          <li>
+            <a href="index.html#about"
+              ><i class="bi bi-person navicon"></i> About</a
+            >
+          </li>
+          <li>
+            <a href="index.html#resume"
+              ><i class="bi bi-file-earmark-text navicon"></i> Resume</a
+            >
+          </li>
+          <li>
+            <a href="index.html#portfolio"
+              ><i class="bi bi-images navicon"></i> Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="index.html#contact"
+              ><i class="bi bi-envelope navicon"></i> Contact</a
+            >
+          </li>
+          <li>
+            <a href="game.html" class="active"
+              ><i class="bi bi-controller navicon"></i> Game</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!-- Games Section -->
+      <section id="game" class="portfolio section">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Games</h2>
+          <p>Koleksi game sederhana untuk mengisi waktu luang Anda.</p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+          <div
+            class="isotope-layout"
+            data-default-filter="*"
+            data-layout="masonry"
+            data-sort="original-order"
+          >
+            <ul
+              class="portfolio-filters isotope-filters"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <li data-filter="*" class="filter-active">All</li>
+              <li data-filter=".filter-arcade">Arcade</li>
+              <li data-filter=".filter-puzzle">Puzzle</li>
+              <li data-filter=".filter-casual">Casual</li>
+            </ul>
+            <!-- End Portfolio Filters -->
+
+            <div
+              class="row gy-4 isotope-container"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <!-- Arcade Games -->
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-arcade"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/jamur.png"
+                      alt="Super Mario"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Super Mario clone</h4>
+                    <p class="small text-muted mb-4">
+                      Game petualangan klasik.
+                    </p>
+                  </div>
+                  <a
+                    href="https://super-mario-ashen-six.vercel.app/"
+                    target="_blank"
+                    class="btn btn-primary btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-arcade"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/456.jpg"
+                      alt="Super Mario"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Prediksi</h4>
+                    <p class="small text-muted mb-4">
+                      Game prediksi sederhana.
+                    </p>
+                  </div>
+                  <a
+                    href="https://prediksi-sigma.vercel.app/"
+                    target="_blank"
+                    class="btn btn-primary btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-arcade"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/pacman.jpg"
+                      alt="Pacman"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Pacman</h4>
+                    <p class="small text-muted mb-4">
+                      Game labirin retro yang seru.
+                    </p>
+                  </div>
+                  <a
+                    href="https://pacman-ten-sable.vercel.app/"
+                    target="_blank"
+                    class="btn btn-primary btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-arcade"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/duck-hunt.jpg"
+                      alt="Duck Hunt"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Duck Hunt</h4>
+                    <p class="small text-muted mb-4">
+                      Uji ketangkasan menembak bebek.
+                    </p>
+                  </div>
+                  <a
+                    href="https://duck-hunt-tau.vercel.app/"
+                    target="_blank"
+                    class="btn btn-primary btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <!-- Puzzle Games -->
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-puzzle"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/sodoku.jpg"
+                      alt="Sudoku"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Sudoku</h4>
+                    <p class="small text-muted mb-4">
+                      Asah otak dengan teka-teki angka.
+                    </p>
+                  </div>
+                  <a
+                    href="https://sudoku-zen-xi.vercel.app/"
+                    target="_blank"
+                    class="btn btn-success btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <!-- <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-puzzle"
+               >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/download.jpg"
+                      alt="Puzzle Doraemon"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Puzzle Doraemon</h4>
+                    <p class="small text-muted mb-4">
+                      Susun kepingan puzzle yang berantakan.
+                    </p>
+                  </div>
+                  <a
+                    href="https://puzzle-doraemon.satriaimaniar.com/"
+                    target="_blank"
+                    class="btn btn-success btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div> -->
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-puzzle"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/puzzle-game.jpg"
+                      alt="Puzzle Game"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Puzzle Game</h4>
+                    <p class="small text-muted mb-4">
+                      Berbagai teka-teki logika menantang.
+                    </p>
+                  </div>
+                  <a
+                    href="https://puzzle-game-pi-pink.vercel.app/"
+                    target="_blank"
+                    class="btn btn-success btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <!-- Casual Games -->
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-casual"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/key-codes.jpg"
+                      alt="Dino Game"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Key-codes</h4>
+                    <p class="small text-muted mb-4">
+                      Testing Keyboard anda berfungsi apa tidak.
+                    </p>
+                  </div>
+                  <a
+                    href="https://key-codes-inky.vercel.app/"
+                    target="_blank"
+                    class="btn btn-info btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-casual"
+               >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/password.png"
+                      alt="Password Game"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Password Generator</h4>
+                    <p class="small text-muted mb-4">
+                      Uji pengetahuan kata sandi Anda.
+                    </p>
+                  </div>
+                  <a
+                    href="https://password-generator-cyan-six.vercel.app/"
+                    target="_blank"
+                    class="btn btn-info btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-casual"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/doodler-jump.png"
+                      alt="Doodle Jump"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Doodle Jump</h4>
+                    <p class="small text-muted mb-4">
+                      Melompat setinggi mungkin!
+                    </p>
+                  </div>
+                  <a
+                    href="https://doodle-jump-jet.vercel.app/"
+                    target="_blank"
+                    class="btn btn-info btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-casual"
+              >
+                <div
+                  class="portfolio-content h-100 p-4 text-center rounded shadow-sm"
+                >
+                  <div class="game-img-wrapper">
+                    <img
+                      src="img game/tictactoe.jpg"
+                      alt="Tic-Tac-Toe"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div class="game-info">
+                    <h4>Tic-Tac-Toe</h4>
+                    <p class="small text-muted mb-4">
+                      Permainan klasik X dan O.
+                    </p>
+                  </div>
+                  <a
+                    href="https://tic-tac-toe-amber-zeta.vercel.app/"
+                    target="_blank"
+                    class="btn btn-info btn-play btn-sm px-4"
+                    >Play Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative light-background">
+      <div class="container">
+        <div class="copyright text-center">
+          <p>
+            © <span>Copyright</span>
+            <strong class="px-1 sitename">SatriaImaniar</strong>
+            <span>All Rights Reserved</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/typed.js/typed.umd.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
